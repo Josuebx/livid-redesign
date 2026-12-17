@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Livid — Rooted in denim</title>
+<meta name="claude:search" content="A concept homepage for a Norwegian denim and clothing brand where scrolling down moves the page sideways, right to left. Cut-out models in jackets, knitwear and jeans drift at different speeds over a light grey studio ground, with oversized serif words behind them, product notes, a campaign call to action and a repair and stores ending. Similar to a horizontal-scroll fashion lookbook or parallax editorial site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e6e5e1;--ink:#151515;--mute:#6b6a66;--ghost:#d2d0c9;--indigo:#1f2b47;--h:1vh;--ease:cubic-bezier(.2,.7,.1,1)}
+@supports(height:1svh){:root{--h:1svh}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:15px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;color:var(--ink);transition:color .4s;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(16px,3.2vh,30px) clamp(18px,3.4vw,44px);pointer-events:none}
+header>*{pointer-events:auto}
+.logo{width:clamp(56px,6vw,78px);height:auto;color:inherit;display:block}
+.end-mode header{color:#fff}
+nav{display:flex;gap:clamp(16px,2.4vw,34px);font-size:13px;font-weight:500}
+nav a,.bag{text-decoration:none;position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:currentColor;scale:0 1;transform-origin:left;transition:scale .4s var(--ease)}
+nav a:hover::after{scale:1 1}
+.tools{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:500}
+.dot{width:22px;height:22px;border:1.5px solid currentColor;border-radius:50%;background:none;padding:0;cursor:pointer}
+@media(max-width:760px){nav{display:none}}
+</style>
+<header>
+  <a href="https://livid.no/" aria-label="Livid home"><svg class="logo" aria-label="Livid" viewBox="0 0 148 60" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M0 58.6267L0.258064 27.5536L0 0.515034C0 0.17178 0.171946 4.63156e-06 0.515988 4.63156e-06H7.6537C7.99775 4.63156e-06 8.16969 0.17178 8.16969 0.515034L7.99774 27.2103L8.16969 53.0472H35.0866C35.3445 53.0472 35.6026 53.2188 35.6026 53.5621V58.6267C35.6026 58.9699 35.4305 59.1416 35.0866 59.1416H0.515988C0.171946 59.1416 0 58.9699 0 58.6267ZM39.3003 8.41211V0.515034C39.3003 0.17178 39.4724 0 39.8163 0H46.7821C47.0402 0 47.2981 0.17178 47.2981 0.515034V8.41211C47.2981 8.75536 47.1261 8.92714 46.7821 8.92714H39.8163C39.5584 8.92714 39.3003 8.75536 39.3003 8.41211ZM39.3003 58.6267L39.3865 36.3089L39.3003 15.4506C39.3003 15.1073 39.4724 14.9357 39.8163 14.9357H46.7821C47.1261 14.9357 47.2981 15.1073 47.2981 15.4506L47.1261 36.3089L47.2981 58.6267C47.2981 58.9699 47.1261 59.1416 46.7821 59.1416H39.8163C39.4724 59.1416 39.3003 58.9699 39.3003 58.6267ZM51.082 14.9357H58.6497C58.9076 14.9357 59.1657 15.0215 59.2516 15.3648L71.721 52.1887L84.5345 15.3648C84.6206 15.0215 84.8787 14.9357 85.1364 14.9357H91.7583C92.1022 14.9357 92.1883 15.1932 92.1022 15.5366L76.279 58.7124C76.1928 59.0556 75.9351 59.1416 75.677 59.1416H67.2492C66.9913 59.1416 66.7333 59.0556 66.6473 58.7124L50.7379 15.5366C50.6519 15.1932 50.7379 14.9357 51.082 14.9357ZM95.542 8.41211V0.515034C95.542 0.17178 95.714 0 96.0582 0H103.024C103.282 0 103.54 0.17178 103.54 0.515034V8.41211C103.54 8.75536 103.368 8.92714 103.024 8.92714H96.0582C95.8001 8.92714 95.542 8.75536 95.542 8.41211ZM95.542 58.6267L95.6282 36.3089L95.542 15.4506C95.542 15.1073 95.714 14.9357 96.0582 14.9357H103.024C103.368 14.9357 103.54 15.1073 103.54 15.4506L103.368 36.3089L103.54 58.6267C103.54 58.9699 103.368 59.1416 103.024 59.1416H96.0582C95.714 59.1416 95.542 58.9699 95.542 58.6267ZM126.329 14.0773C132.435 13.9915 137.079 16.5665 140.088 21.2876V0.515034C140.088 0.257595 140.26 0 140.604 0H147.484C147.828 0 148 0.17178 148 0.515034L147.828 25.4936L148 58.6267C148 58.9699 147.828 59.1416 147.484 59.1416H140.604C140.26 59.1416 140.088 58.9699 140.088 58.6267L140.26 52.1887C137.336 57.0814 132.521 60 126.157 60C114.203 60 107.84 50.043 107.84 37.1674C107.84 24.3777 114.633 14.1631 126.329 14.0773ZM128.135 54.5921C135.789 54.5921 140.432 48.8413 140.518 37.425C140.604 26.0944 136.132 19.3992 128.307 19.3992C119.793 19.3134 115.837 26.5237 115.837 36.5665C115.837 47.2104 119.793 54.6781 128.135 54.5921Z" fill="currentColor"/> </svg></a>
+  <nav aria-label="Main">
+    <a href="#men" data-go="Rooted in denim">Men</a>
+    <a href="#women" data-go="Women">Women</a>
+    <a href="https://livid.no/collections/jeans">Jeans</a>
+    <a href="https://livid.no/pages/repair-service">Repair</a>
+    <a href="https://livid.no/pages/stores">Stores</a>
+  </nav>
+  <div class="tools"><a class="bag" href="https://livid.no/cart">Bag 0</a><button class="dot" aria-label="Menu"></button></div>
+</header>
+
+<style>
+.runway{position:relative}
+.stage{position:sticky;top:0;height:calc(100*var(--h));overflow:hidden}
+.track{position:absolute;inset:0 auto 0 0;height:100%;width:calc(2930*var(--h));will-change:transform}
+.track>*{position:absolute;left:calc(var(--x)*var(--h))}
+.f,.fb,.ph{z-index:1}
+.f{top:calc(var(--y)*var(--h));height:calc(var(--z)*var(--h));width:auto;user-select:none;-webkit-user-drag:none}
+.fb{bottom:0;height:calc(var(--z)*var(--h));width:auto;user-select:none;-webkit-user-drag:none}
+.big{z-index:0;top:calc(var(--y)*var(--h));font-size:calc(var(--z)*var(--h));line-height:.9;color:var(--ghost);white-space:nowrap;margin:0;letter-spacing:-.01em}
+.ph{top:calc(var(--y)*var(--h));width:calc(var(--w)*var(--h));height:calc(var(--z)*var(--h));object-fit:cover}
+</style>
+
+<style>
+.intro{top:calc(15*var(--h));width:calc(30*var(--h));max-width:300px;z-index:2}
+.intro p{margin:0 0 .9em;font-size:clamp(13px,1.6vh,16px)}
+.jump{display:flex;gap:18px}.jump a{font-weight:600;text-decoration:none;border-bottom:1px solid;padding:10px 0 2px}
+.intro b{font-weight:600;display:block;font-size:clamp(14px,1.9vh,18px);margin-bottom:.5em}
+.hint{bottom:calc(16*var(--h));display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500}
+.hint i{display:block;width:44px;height:1px;background:var(--ink);position:relative;overflow:hidden}
+.hint i::after{content:"";position:absolute;inset:0;background:var(--bg);animation:sweep 2.2s var(--ease) infinite}
+@keyframes sweep{0%{translate:-100% 0}50%{translate:0 0}100%{translate:100% 0}}
+
+.card{top:calc(var(--y)*var(--h));width:calc(40*var(--h));max-width:380px;z-index:3}
+.card>*{opacity:0;translate:0 18px;transition:opacity .9s var(--ease),translate 1s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+.card>:nth-child(2){--i:1}.card>:nth-child(3){--i:2}.card>:nth-child(4){--i:3}.card>:nth-child(5){--i:4}.card>:nth-child(6){--i:5}
+.card.in>*{opacity:1;translate:0 0}
+.card .k{font-size:12px;color:var(--mute);margin:0 0 10px}
+.card h3{font:400 clamp(30px,5.2vh,52px)/1 "Instrument Serif",Georgia,serif;margin:0 0 14px}
+.card .d{margin:0 0 16px;font-size:clamp(13px,1.6vh,15px);color:#3a3936}
+.card .sw{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;padding:0;list-style:none;font-size:12px}
+.card .sw li{display:flex;align-items:center;gap:6px;border:1px solid #c9c7c0;padding:5px 10px 5px 6px;border-radius:99px}
+.card .sw li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #cfcdc6;padding-top:14px}
+.pr{font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;background:var(--indigo);color:#fff;text-decoration:none;font-size:13px;font-weight:500;border:0;cursor:pointer;font-family:inherit}
+.btn::after{content:"→";transition:translate .3s var(--ease)}
+.btn:hover::after{translate:4px 0}
+.btn:focus-visible,.dot:focus-visible,nav a:focus-visible,.hud button:focus-visible{outline:2px solid var(--indigo);outline-offset:3px}
+</style>
+
+<main class="runway" id="runway">
+ <div class="stage">
+  <div class="track" id="track">
+
+   <!-- 01 · Rooted in denim -->
+   <h1 class="big serif" style="--x:8;--y:31;--z:30" data-s=".55" data-ch="Rooted in denim">Rooted in denim</h1>
+   <div class="intro" style="--x:8">
+     <b>Norwegian denim and clothing</b>
+     <p>Contemporary menswear and womenswear with Japanese denim, premium materials and European craftsmanship.</p>
+     <p class="jump"><a href="https://livid.no/collections/men">Shop men</a><a href="#women" data-go="Women">Explore women →</a></p>
+   </div>
+   <div class="hint" style="--x:8"><span>Scroll</span><i></i></div>
+   <img class="f" src="img/fade0.webp" width="444" height="1500" alt="Model in Fuller Japan Fade jeans and white tee, front" style="--x:42;--y:11;--z:95" data-s="1">
+   <img class="f" src="img/fade3.webp" width="350" height="1500" alt="Fuller Japan Fade, back view" style="--x:86;--y:27;--z:63" data-s=".82">
+   <img class="f" src="img/grime0-xl.webp" width="713" height="2269" alt="Fuller Japan Blue Grime, close" style="--x:122;--y:5;--z:212" data-s="1.22">
+   <div class="card rv" style="--x:206;--y:30" data-s="1">
+     <p class="k">Jeans · Core</p>
+     <h3>Fuller Japan</h3>
+     <p class="d">Mid-to-high rise with a straight leg. A modern take on the classic straight, in 13 Oz cotton denim from the Japanese mill Kuroki.</p>
+     <ul class="sw"><li style="--c:#a9c3dd">Fade</li><li style="--c:#2c3a52">Blue Grime</li><li style="--c:#3b4f7c">Indigo Rinse</li></ul>
+     <div class="row"><span class="pr">2 400 kr</span><a class="btn" href="https://livid.no/products/fuller-japan-fade">Shop Fuller</a></div>
+   </div>
+   <img class="f" src="img/grime5.webp" width="459" height="1500" alt="Fuller Japan Blue Grime, back view" style="--x:262;--y:9;--z:97" data-s="1.08">
+
+   <!-- 02 · Balo -->
+   <h2 class="big serif" style="--x:300;--y:30;--z:30" data-s=".55" data-ch="Balo Butternut">Balo</h2>
+   <img class="fb" src="img/butter0.webp" width="794" height="1500" alt="Balo Butternut wax jacket, front" style="--x:338;--z:94" data-s="1">
+   <img class="fb" src="img/butter1.webp" width="581" height="1500" alt="Balo Butternut, back" style="--x:398;--z:60" data-s=".8">
+   <div class="card rv" style="--x:438;--y:28" data-s="1">
+     <p class="k">Outerwear · AW26</p>
+     <h3>Balo Butternut</h3>
+     <p class="d">A technical wax jacket in Olmetex fabric from Italy, lined with custom flannel. Roomy for layering, with side fasteners to cinch the waist.</p>
+     <ul class="sw"><li style="--c:#8a6a48">Butternut</li></ul>
+     <div class="row"><span class="pr">6 500 kr</span><a class="btn" href="https://livid.no/products/liv-bl-bttrnt">Shop Balo</a></div>
+   </div>
+   <img class="f" src="img/butter0-xl.webp" width="1226" height="2316" alt="Balo Butternut, close" style="--x:494;--y:3;--z:188" data-s="1.2">
+
+   <!-- 03 · AW26 -->
+   <h2 class="big serif" style="--x:630;--y:24;--z:46" data-s=".5" data-ch="Autumn / Winter 26">AW26</h2>
+   <div class="card rv cta" style="--x:660;--y:36" data-s="1.04">
+     <p class="k">New arrivals</p>
+     <h3>Autumn / Winter 26</h3>
+     <p class="d">The new collection, in store and online. New doors open every other day at 10:00.</p>
+     <div class="row" style="border:0;padding:0"><a class="btn" href="https://livid.no/collections/new-arrivals">Shop the collection</a></div>
+   </div>
+   <img class="ph" src="img/aw26b.webp" alt="AW26 campaign, wide-leg jeans and leather jacket" style="--x:722;--y:13;--w:52;--z:70" data-s="1.14">
+   <img class="ph" src="img/aw26a.webp" alt="AW26 campaign, dark wide-leg denim" style="--x:792;--y:32;--w:34;--z:46" data-s=".88">
+
+   <!-- 04 · Gillish -->
+   <h2 class="big serif" style="--x:850;--y:30;--z:30" data-s=".55" data-ch="Gillish Navy">Gillish</h2>
+   <img class="f" src="img/navy0.webp" width="463" height="1500" alt="Gillish Navy wax coat, front" style="--x:872;--y:9;--z:96" data-s="1">
+   <img class="f" src="img/navy3.webp" width="504" height="1500" alt="Gillish Navy, back" style="--x:920;--y:25;--z:65" data-s=".82">
+   <div class="card rv" style="--x:960;--y:30" data-s="1">
+     <p class="k">Outerwear · AW26</p>
+     <h3>Gillish Navy</h3>
+     <p class="d">A long technical wax coat with a boxy fit and light flannel lining. A long back split, wide collar and two large flap pockets.</p>
+     <ul class="sw"><li style="--c:#22354a">Navy</li><li style="--c:#1b1b1b">Black Wax</li></ul>
+     <div class="row"><span class="pr">7 500 kr</span><a class="btn" href="https://livid.no/products/liv-gllsh-nvy">Shop Gillish</a></div>
+   </div>
+   <img class="f" src="img/walnut0-xl.webp" width="657" height="2265" alt="Rambler Walnut knit, close" style="--x:1018;--y:4;--z:204" data-s="1.22">
+
+   <!-- 05 · Rambler -->
+   <h2 class="big serif" style="--x:1098;--y:30;--z:30" data-s=".55" data-ch="Rambler Walnut">Rambler</h2>
+   <img class="fb" src="img/walnut2.webp" width="463" height="1500" alt="Rambler Walnut, side" style="--x:1118;--z:92" data-s="1">
+   <div class="card rv" style="--x:1162;--y:30" data-s="1">
+     <p class="k">Knitwear · Core</p>
+     <h3>Rambler Walnut</h3>
+     <p class="d">An alpaca and merino knit with a soft, fuzzy hand. Regular fit, with a ribbed hem to fold up or leave natural.</p>
+     <ul class="sw"><li style="--c:#8b7a68">Walnut</li><li style="--c:#8f8f8c">Grey</li></ul>
+     <div class="row"><span class="pr">3 000 kr</span><a class="btn" href="https://livid.no/products/liv-rmblr-wlnt">Shop Rambler</a></div>
+   </div>
+   <img class="f" src="img/walnut0.webp" width="435" height="1500" alt="Rambler Walnut, full look" style="--x:1218;--y:26;--z:64" data-s=".82">
+
+   <!-- 06 · Western -->
+   <h2 class="big serif" style="--x:1262;--y:30;--z:30" data-s=".55" data-ch="Western Shirt">Western</h2>
+   <img class="fb" src="img/western3.webp" width="637" height="1500" alt="Western Shirt Japan Blue, three-quarter" style="--x:1270;--z:100" data-s="1.12">
+   <img class="f" src="img/western0.webp" width="452" height="1500" alt="Western Shirt Japan Blue, full look" style="--x:1334;--y:15;--z:83" data-s=".9">
+   <div class="card rv" style="--x:1378;--y:30" data-s="1">
+     <p class="k">Shirts · Core</p>
+     <h3>Western Shirt</h3>
+     <p class="d">The classic denim Western in 7 Oz Japanese denim from Collect. Saw-tooth pockets, angular yokes and mother of pearl press buttons.</p>
+     <ul class="sw"><li style="--c:#2d4d86">Japan Blue</li><li style="--c:#222">Japan Black</li></ul>
+     <div class="row"><span class="pr">2 900 kr</span><a class="btn" href="https://livid.no/products/liv-wstrn-shrt-jpn-bl">Shop Western</a></div>
+   </div>
+   <img class="fb" src="img/western4.webp" width="584" height="1500" alt="Western Shirt Japan Blue, side" style="--x:1432;--z:78" data-s="1.05">
+
+   <!-- 07 · Women -->
+   <h2 class="big serif" style="--x:1500;--y:30;--z:30" data-s=".55" data-ch="Women" id="women">Women</h2>
+   <div class="intro" style="--x:1504">
+     <b>Womenswear</b>
+     <p>Japanese denim, soft knits and relaxed shapes for autumn and winter.</p>
+   </div>
+   <img class="f" src="img/keri0.webp" width="402" height="1500" alt="Keri Japan Kobe Blue wide jeans, front" style="--x:1534;--y:11;--z:95" data-s="1">
+   <img class="f" src="img/keri2.webp" width="269" height="1500" alt="Keri Japan Kobe Blue, side" style="--x:1574;--y:27;--z:63" data-s=".82">
+   <img class="f" src="img/frances0.webp" width="321" height="1500" alt="Frances Japan Blue Graze jeans" style="--x:1598;--y:15;--z:85" data-s=".93">
+   <div class="card rv" style="--x:1640;--y:30" data-s="1">
+     <p class="k">Women · Jeans</p>
+     <h3>Keri Japan</h3>
+     <p class="d">Our unisex wide straight, worn high on the waist or low and baggy. 13 Oz wideloom denim from Kuroki, washed to an electric blue.</p>
+     <ul class="sw"><li style="--c:#4f74a8">Kobe Blue</li><li style="--c:#1b1b1b">Black</li></ul>
+     <div class="row"><span class="pr">2 600 kr</span><a class="btn" href="https://livid.no/products/keri-japan-kobe-blue">Shop Keri</a></div>
+   </div>
+   <img class="f" src="img/alpine0-xl.webp" width="1186" height="2326" alt="Alpine Butternut Heavy Waffle, close" style="--x:1700;--y:4;--z:172" data-s="1.2">
+
+   <!-- 08 · Alpine -->
+   <h2 class="big serif" style="--x:1800;--y:30;--z:30" data-s=".55" data-ch="Alpine Butternut">Alpine</h2>
+   <img class="f" src="img/alpine1.webp" width="481" height="1500" alt="Alpine Butternut Heavy Waffle, full look" style="--x:1816;--y:10;--z:96" data-s="1">
+   <img class="fb" src="img/alpine3.webp" width="560" height="1500" alt="Alpine Butternut, side" style="--x:1866;--z:64" data-s=".82">
+   <div class="card rv" style="--x:1904;--y:30" data-s="1">
+     <p class="k">Women · Sweaters</p>
+     <h3>Alpine Butternut</h3>
+     <p class="d">A relaxed fit with dropped shoulders and a full-length two-way silver zipper, in a heavy cotton waffle jersey.</p>
+     <ul class="sw"><li style="--c:#a08b68">Butternut</li></ul>
+     <div class="row"><span class="pr">2 500 kr</span><a class="btn" href="https://livid.no/products/liv-alph-bttrnt-hvy-wffl">Shop Alpine</a></div>
+   </div>
+   <img class="fb" src="img/amber0.webp" width="680" height="1500" alt="Amber Japan Bronzer shirt, front" style="--x:1962;--z:100" data-s="1.12">
+
+   <!-- 09 · Amber -->
+   <h2 class="big serif" style="--x:2022;--y:30;--z:30" data-s=".55" data-ch="Amber Japan Bronzer">Amber</h2>
+   <img class="f" src="img/amber2.webp" width="553" height="1500" alt="Amber Japan Bronzer, full look" style="--x:2044;--y:12;--z:90" data-s=".94">
+   <div class="card rv" style="--x:2090;--y:30" data-s="1">
+     <p class="k">Women · Shirts</p>
+     <h3>Amber Japan</h3>
+     <p class="d">Boxy and cropped above the hip, with a button-down collar and square chest pocket. 7 Oz Japanese denim from Collect, overdyed to a bronze.</p>
+     <ul class="sw"><li style="--c:#4e4639">Bronzer</li><li style="--c:#6e5236">Nutmeg</li></ul>
+     <div class="row"><span class="pr">2 600 kr</span><a class="btn" href="https://livid.no/products/liv-ambr-jpn-brnzr">Shop Amber</a></div>
+   </div>
+   <img class="fb" src="img/tiki0.webp" width="710" height="1500" alt="Tiki Butternut Noil Silk shirt" style="--x:2146;--z:92" data-s="1.06">
+
+   <!-- 10 · Tori -->
+   <h2 class="big serif" style="--x:2208;--y:30;--z:30" data-s=".55" data-ch="Tori Twisted">Tori</h2>
+   <img class="f" src="img/tori0.webp" width="387" height="1500" alt="Tori Twisted Bean jeans, front" style="--x:2222;--y:10;--z:96" data-s="1">
+   <img class="f" src="img/tori3.webp" width="470" height="1500" alt="Tori Twisted Bean, side" style="--x:2262;--y:27;--z:64" data-s=".82">
+   <div class="card rv" style="--x:2298;--y:30" data-s="1">
+     <p class="k">Women · Jeans</p>
+     <h3>Tori Twisted</h3>
+     <p class="d">Mid-waisted and relaxed with a subtle barrel shape and a twisted outseam. 13 Oz Candiani denim, garment-dyed and washed down.</p>
+     <ul class="sw"><li style="--c:#2a2826">Bean</li></ul>
+     <div class="row"><span class="pr">2 600 kr</span><a class="btn" href="https://livid.no/products/liv-tr-twstd-bn">Shop Tori</a></div>
+   </div>
+   <img class="f" src="img/deka1-xl.webp" width="780" height="2266" alt="Deka Coffee Stripe knit, close" style="--x:2356;--y:4;--z:190" data-s="1.2">
+
+   <!-- 11 · Repair & stores -->
+   <h2 class="big serif" style="--x:2440;--y:20;--z:40" data-s=".55" data-ch="Repair &amp; stores">40.000</h2>
+   <div class="card rv" style="--x:2448;--y:56" data-s="1">
+     <p class="k">Repair service</p>
+     <h3>Made to be mended</h3>
+     <p class="d">We have offered repairs since 2010 and have given more than 40.000 pairs a longer life.</p>
+     <div class="row" style="border:0;padding:0"><a class="btn" href="https://livid.no/pages/repair-service">Book a repair</a></div>
+   </div>
+   <img class="ph" src="img/repair.webp" alt="Denim being repaired on a sewing machine" style="--x:2532;--y:12;--w:70;--z:70" data-s="1.1">
+   <div class="stores rv card" style="--x:2630;--y:14" data-s="1">
+     <p class="k">Our stores</p>
+     <h3>Visit us</h3>
+     <ul>
+       <li><img src="img/trondheim.webp" alt="Livid Trondheim interior"><b>Trondheim</b></li>
+       <li><img src="img/oslo.webp" alt="Livid Oslo, Prinsens gate"><b>Oslo, Prinsens gate</b></li>
+       <li><img src="img/bergen.webp" alt="Livid Bergen interior"><b>Bergen</b></li>
+       <li><img src="img/stavanger.webp" alt="Livid Stavanger interior"><b>Stavanger</b></li>
+     </ul>
+     <p class="also">Also at Markveien, Oslo.</p>
+   </div>
+   <style>
+    .stores{width:calc(118*var(--h));max-width:none}
+    .stores ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(2*var(--h))}
+    .stores img{width:100%;aspect-ratio:4/5;height:auto;max-height:calc(40*var(--h));object-fit:cover;display:block;margin-bottom:10px}
+    .stores b{font-weight:500;font-size:13px}
+    .also{font-size:12px;color:var(--mute);margin:14px 0 0}
+   </style>
+
+   <section class="end" style="--x:2770">
+     <div>
+       <h2 class="serif">Join our newsletter</h2>
+       <p>Get a 20$ giftcard on your first order when you sign up.</p>
+       <form id="nl"><label for="email" class="sr">Email</label><input id="email" name="email" type="email" required placeholder="Your email"><button class="btn" style="background:#fff;color:var(--indigo)">Sign up</button></form>
+       <p class="ok" id="ok" hidden>Thank you — check your inbox.</p>
+     </div>
+     <div class="cols">
+       <div><b>Company</b><a href="https://livid.no/pages/about-us">About us</a><a href="https://livid.no/pages/stores">Stockists</a><a href="https://livid.no/pages/careers">Careers</a></div>
+       <div><b>Help</b><a href="https://livid.no/pages/faq">Help &amp; FAQ</a><a href="https://livid.no/pages/repair-service">Repair service</a><a href="https://livid.no/pages/terms">Terms</a></div>
+       <div><b>Contact</b><a href="https://www.instagram.com/livid_jeans/">Instagram</a><a href="https://www.facebook.com/lividjeans">Facebook</a><a href="https://livid.no/pages/contact">Contact us</a></div>
+     </div>
+     <p class="copy">© Livid · Concept by Box</p>
+   </section>
+   <style>
+    .end{top:0;height:100%;width:calc(160*var(--h));background:var(--indigo);color:#e9ecf3;padding:calc(16*var(--h)) calc(9*var(--h)) calc(6*var(--h));display:flex;flex-direction:column;justify-content:space-between}
+    .end h2{font-size:clamp(36px,7vh,72px);line-height:1;margin:0 0 14px;color:#fff}
+    .end p{margin:0 0 22px;max-width:420px}
+    .end form{display:flex;gap:8px;max-width:460px;flex-wrap:wrap}
+    .end input{flex:1 1 200px;min-height:44px;font:16px "Inter Tight",sans-serif;padding:0 14px;border:1px solid #6b7799;background:transparent;color:#fff}
+    .end input::placeholder{color:#9aa4bf}
+    .end input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+    .ok{color:#fff;margin-top:12px}
+    .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:13px}
+    .cols b{display:block;color:#fff;font-weight:500;margin-bottom:10px}
+    .cols a{display:block;text-decoration:none;color:#b8c0d6;padding:3px 0}
+    .cols a:hover{color:#fff}
+    .copy{font-size:12px;color:#8a94b0}
+    .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+   </style>
+  </div>
+ </div>
+</main>
+
+<style>
+.hud{position:fixed;left:0;bottom:0;z-index:20;display:flex;align-items:center;gap:16px;background:var(--indigo);color:#fff;height:clamp(48px,7vh,64px);padding:0 22px;font-size:12px;min-width:min(330px,70vw)}
+.hud .n{font-variant-numeric:tabular-nums}
+.hud .bar{width:56px;height:1px;background:#ffffff40;position:relative}
+.hud .bar i{position:absolute;inset:0;background:#fff;transform-origin:left;scale:0 1}
+.hud .t{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arrows{position:fixed;right:clamp(14px,3vw,40px);bottom:clamp(8px,2vh,18px);z-index:20;display:flex;gap:4px}
+.arrows button{width:44px;height:44px;border:0;background:none;cursor:pointer;color:var(--ink);font-size:20px;display:grid;place-items:center}
+.arrows button:disabled{opacity:.25;cursor:default}
+.end-mode .arrows button{color:#fff}
+</style>
+<div class="hud" aria-live="polite"><span class="n" id="hn">01</span><span class="bar"><i id="hb"></i></span><span class="n" id="ht">07</span><span class="t" id="hc">Rooted in denim</span></div>
+<div class="arrows"><button id="prev" aria-label="Previous section">‹</button><button id="next" aria-label="Next section">›</button></div>
+
+<script>
+{
+const runway=document.getElementById('runway'),track=document.getElementById('track');
+const hn=document.getElementById('hn'),ht=document.getElementById('ht'),hb=document.getElementById('hb'),hc=document.getElementById('hc');
+const prevB=document.getElementById('prev'),nextB=document.getElementById('next');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let VW=0,VH=0,max=0,cur=0,items=[],reveals=[],chapters=[],endX=0,last=-1;
+
+function measure(){
+  VW=innerWidth;VH=document.querySelector('.stage').clientHeight;
+  max=Math.max(0,track.scrollWidth-VW);
+  runway.style.height=(max+VH)+'px';
+  items=[...track.querySelectorAll('[data-s]')].map(el=>({el,s:+el.dataset.s,c:el.offsetLeft+el.offsetWidth/2}));
+  reveals=[...track.querySelectorAll('.rv')].map(el=>({el,x:el.offsetLeft}));
+  chapters=[...track.querySelectorAll('[data-ch]')].map(el=>({x:Math.max(0,el.offsetLeft-VW*.04),name:el.dataset.ch}));
+  endX=track.querySelector('.end').offsetLeft;
+  ht.textContent=String(chapters.length).padStart(2,'0');
+}
+
+function frame(){
+  const tgt=Math.min(max,Math.max(0,scrollY));
+  cur=still?tgt:cur+(tgt-cur)*.085;
+  if(Math.abs(tgt-cur)<.05)cur=tgt;
+  track.style.transform=`translate3d(${-cur}px,0,0)`;
+  const mid=cur+VW/2;
+  for(const it of items){
+    const d=it.c-mid;
+    if(Math.abs(d)>VW*1.6)continue;
+    it.el.style.translate=still?'':`${(d*(it.s-1)).toFixed(1)}px 0`;
+  }
+  for(const r of reveals)if(!r.el.classList.contains('in')&&r.x-cur<VW*.84)r.el.classList.add('in');
+  let k=0;chapters.forEach((c,i)=>{if(c.x<=cur+VW*.35)k=i});
+  if(k!==last){last=k;hn.textContent=String(k+1).padStart(2,'0');hc.textContent=chapters[k].name;prevB.disabled=k===0&&cur<10;}
+  hb.style.scale=`${max?cur/max:0} 1`;
+  nextB.disabled=cur>=max-2;prevB.disabled=cur<2;
+  document.body.classList.toggle('end-mode',endX-cur<VW*.6);
+  requestAnimationFrame(frame);
+}
+
+function go(dir){
+  const p=Math.min(max,Math.max(0,scrollY));
+  let t;
+  if(dir>0){t=chapters.find(c=>c.x>p+8);t=t?t.x:max}
+  else{const back=chapters.filter(c=>c.x<p-8);t=back.length?back[back.length-1].x:0}
+  scrollTo(0,Math.min(max,t));
+}
+prevB.addEventListener('click',()=>go(-1));
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const c=chapters.find(c=>c.name===a.dataset.go);if(c)scrollTo(0,Math.min(max,c.x))}));
+nextB.addEventListener('click',()=>go(1));
+addEventListener('keydown',e=>{
+  if(e.target.closest('input'))return;
+  if(e.key==='ArrowRight'){e.preventDefault();go(1)}
+  if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}
+});
+addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();scrollBy(0,e.deltaX)}},{passive:false});
+
+document.getElementById('nl').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false;e.target.reset()});
+
+addEventListener('resize',measure);
+addEventListener('load',measure);
+measure();
+requestAnimationFrame(frame);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
